@@ -4,4 +4,4 @@
   <br/><br/><br/>
 </div>
 
-ヾ(o≧∀≦o)ﾉﾞ
+Cornell '31
