@@ -3,5 +3,4 @@
   
   <br/><br/><br/>
 </div>
-
 Cornell '31
